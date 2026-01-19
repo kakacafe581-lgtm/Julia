@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Um Enigma de Amor 💖</title>
+  <style>
+    body {
+      background-color: #ffe6f0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 50px;
+    }
+    input, button {
+      padding: 10px;
+      font-size: 16px;
+      margin-top: 10px;
+    }
+    #presente {
+      display: none;
+      margin-top: 30px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>💌 Um Enigma de Amor 💌</h1>
+
+  <p>
+    Para descobrir o presente,<br>
+    resolva o enigma:
+  </p>
+
+  <p><strong>
+    Some os dias dos nossos aniversários 💞
+  </strong></p>
+
+  <input type="password" id="senha" placeholder="Digite a resposta">
+  <br>
+  <button onclick="verificar()">Desbloquear 💖</button>
+
+  <div id="presente">
+    <p>✨ Você conseguiu ✨</p>
+    <a href="https://www.canva.com/design/DAG-4Ue2NS8/CzvqNTpYuL8KrGgSy_g62A/edit?utm_content=DAG-4Ue2NS8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="_blank">
+      💝 Clique aqui para ver seu presente 💝
+    </a>
+  </div>
+
+  <script>
+    function verificar() {
+      const senha = document.getElementById("senha").value;
+      if (senha === "13") {
+        document.getElementById("presente").style.display = "block";
+      } else {
+        alert("Senha errada 😘 tenta de novo, meu amor");
+      }
+    }
+  </script>
+
+</body>
+</html>
